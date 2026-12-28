@@ -1,0 +1,226 @@
+---
+title: "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs"
+author: "Chunlei Ge"
+date: "December 2026"
+format:
+  html:
+    toc: true
+    code-fold: true
+    code-summary: "Show code"
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+#| code-summary: "Show R setup and database connection"
+library(DBI)
+library(odbc)
+library(ggplot2)
+library(dplyr)
+
+# Pick an installed SQL Server ODBC driver (e.g. "ODBC Driver 17 for SQL Server")
+drv <- grep("SQL Server", odbc::odbcListDrivers()$name, value = TRUE)
+drv <- tail(sort(unique(drv)), 1)
+
+con <- dbConnect(
+  odbc::odbc(),
+  Driver   = drv,
+  Server   = "localhost\\SQLEXPRESS",
+  Database = "BCSurgWait",
+  Trusted_Connection     = "Yes",
+  TrustServerCertificate = "Yes"
+)
+```
+
+## Summary
+
+- **Pandemic shock.** Completed scheduled surgeries in British Columbia fell by about 45% in Q1 2020/21 (36,642 vs 66,329 a year earlier), and the 90th-percentile wait rose to about 41 weeks in Q2–Q3 2020/21.
+- **Capacity has recovered, but the waitlist has not shrunk.** By 2024/25, quarterly volumes exceeded pre-pandemic levels (77,056 in Q1 2024/25, about 16% above Q1 2019/20) and the median wait was shorter than before the pandemic (about 6.3 vs 7.1 weeks). However, the 90th-percentile wait is back to about 31 weeks, no better than before, and about 95,600 cases were waiting at the end of 2024/25, roughly 10% more than at the end of 2018/19.
+- **Interior Health backlogs.** In Q4 2024/25, tympanoplasty had the longest 90th-percentile wait in Interior Health (85.8 weeks). Hip and knee replacements combine long waits (about 53 weeks at the 90th percentile) with the largest waitlists, so they affect the most patients.
+
+## Data
+
+Source: [BC Surgical Wait Times](https://catalogue.data.gov.bc.ca/), Ministry of Health, quarterly file (fiscal years 2009/10 to 2024/25; 202,953 rows). Licence: Open Government Licence – British Columbia. The data cover scheduled (elective) inpatient and day surgery only.
+
+Key features of the data that shaped the analysis:
+
+1. **Summary rows are mixed with detail rows** (`All Health Authorities`, `All Facilities`, `All Procedures`). Summing the whole table would double-count cases, so each query selects one level explicitly.
+2. **Percentiles cannot be aggregated.** The 50th and 90th percentile waits are computed by the Ministry at every level. This analysis uses the published summary rows instead of averaging percentiles.
+3. **Small counts are suppressed.** Values below 5 appear as `<5` (about 28% of rows for cases waiting and 29% for cases completed), and the wait times for those rows are suppressed too. Suppression is **not random**: it affects about 38% of rows in Northern Health versus about 25% in Fraser Health, because small rural hospitals perform few cases of each procedure. Dropping these rows would bias facility-level comparisons towards large urban hospitals.
+4. **A further 54 rows** (Uterine Surgery and Rib Resection only) have suppressed wait times although 5 or more cases were completed. The rule behind this is not documented; these rows are left as missing.
+5. A zero is a real value: `0` completed cases (15,771 rows) means no surgeries that quarter, and a median wait of 0 weeks means half of the patients had surgery within the same week as booking.
+
+### Cleaning in SQL Server
+
+The raw file was loaded as text into a staging table, then validated and converted:
+
+```{sql}
+#| connection: con
+#| eval: false
+-- Validation: values that are neither numbers nor '<5' (result: 0 for all four columns)
+SELECT COUNT(*) AS n_dirty
+FROM raw_wait_times
+WHERE (COMPLETED <> '<5' OR COMPLETED IS NULL)
+  AND TRY_CAST(COMPLETED AS INT) IS NULL;
+
+-- Clean table: numeric types plus suppression flags
+SELECT
+    FISCAL_YEAR AS fiscal_year, QUARTER AS quarter,
+    HEALTH_AUTHORITY AS health_authority, HOSPITAL_NAME AS hospital,
+    PROCEDURE_GROUP AS procedure_group,
+    TRY_CAST(WAITING   AS INT)              AS waiting,
+    TRY_CAST(COMPLETED AS INT)              AS completed,
+    TRY_CAST(PERCENTILE_COMP_50TH AS FLOAT) AS p50_weeks,
+    TRY_CAST(PERCENTILE_COMP_90TH AS FLOAT) AS p90_weeks,
+    CASE WHEN WAITING   = '<5' THEN 1 ELSE 0 END AS waiting_suppressed,
+    CASE WHEN COMPLETED = '<5' THEN 1 ELSE 0 END AS completed_suppressed
+INTO wait_times_clean
+FROM raw_wait_times;
+```
+
+## 1. Province-wide trend
+
+```{sql}
+#| connection: con
+#| output.var: prov
+SELECT fiscal_year, quarter, completed, waiting, p50_weeks, p90_weeks
+FROM wait_times_clean
+WHERE health_authority = 'All Health Authorities'
+  AND hospital         = 'All Facilities'
+  AND procedure_group  = 'All Procedures'
+ORDER BY fiscal_year, quarter;
+```
+
+```{r}
+#| label: fig-volume
+#| fig-cap: "Completed surgeries per quarter and cases waiting at quarter end, British Columbia."
+prov <- prov |>
+  mutate(period = factor(paste(fiscal_year, quarter),
+                         levels = paste(fiscal_year, quarter)))
+
+prov_long <- bind_rows(
+  transmute(prov, period, measure = "Completed in quarter", value = completed),
+  transmute(prov, period, measure = "Waiting at quarter end", value = waiting)
+)
+
+covid <- which(prov$fiscal_year == "2020/21" & prov$quarter == "Q1")
+brk   <- levels(prov$period)[grepl("Q1$", levels(prov$period))]
+
+ggplot(prov_long, aes(period, value, colour = measure, group = measure)) +
+  annotate("rect", xmin = covid - 0.5, xmax = covid + 0.5,
+           ymin = -Inf, ymax = Inf, alpha = 0.15) +
+  geom_line(linewidth = 0.9) +
+  scale_x_discrete(breaks = brk, labels = sub(" Q1", "", brk)) +
+  scale_y_continuous(labels = scales::comma) +
+  labs(x = "Fiscal year", y = "Cases", colour = NULL) +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "top",
+        axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+```{r}
+#| label: fig-wait
+#| fig-cap: "Median and 90th-percentile wait for completed surgeries, British Columbia."
+prov_wait <- bind_rows(
+  transmute(prov, period, measure = "Median (50th percentile)", weeks = p50_weeks),
+  transmute(prov, period, measure = "90th percentile", weeks = p90_weeks)
+)
+
+ggplot(prov_wait, aes(period, weeks, colour = measure, group = measure)) +
+  annotate("rect", xmin = covid - 0.5, xmax = covid + 0.5,
+           ymin = -Inf, ymax = Inf, alpha = 0.15) +
+  geom_line(linewidth = 0.9) +
+  scale_x_discrete(breaks = brk, labels = sub(" Q1", "", brk)) +
+  labs(x = "Fiscal year", y = "Weeks", colour = NULL) +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "top",
+        axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+The shaded quarter is Q1 2020/21, when elective surgeries were postponed.
+
+## 2. Year-over-year change (window function `LAG`)
+
+Comparing each quarter with the same quarter of the previous year removes seasonal differences between quarters.
+
+```{sql}
+#| connection: con
+#| output.var: yoy
+WITH prov AS (
+    SELECT fiscal_year, quarter, completed
+    FROM wait_times_clean
+    WHERE health_authority = 'All Health Authorities'
+      AND hospital         = 'All Facilities'
+      AND procedure_group  = 'All Procedures'
+)
+SELECT
+    fiscal_year,
+    quarter,
+    completed,
+    LAG(completed) OVER (PARTITION BY quarter ORDER BY fiscal_year) AS completed_last_year,
+    completed - LAG(completed) OVER (PARTITION BY quarter ORDER BY fiscal_year) AS yoy_change
+FROM prov
+WHERE fiscal_year >= '2018/19'
+ORDER BY fiscal_year, quarter;
+```
+
+```{r}
+#| label: tbl-yoy
+#| tbl-cap: "Completed surgeries compared with the same quarter one year earlier, 2019/20 onwards."
+yoy |>
+  filter(fiscal_year >= "2019/20") |>
+  mutate(pct_change = round(100 * yoy_change / completed_last_year, 1)) |>
+  knitr::kable(format.args = list(big.mark = ","),
+               col.names = c("Fiscal year", "Quarter", "Completed",
+                             "Same quarter last year", "Change", "Change (%)"))
+```
+
+## 3. Interior Health: longest waits by procedure (window function `RANK`)
+
+```{sql}
+#| connection: con
+#| output.var: ih
+SELECT TOP 10
+    procedure_group,
+    waiting,
+    p90_weeks,
+    RANK() OVER (ORDER BY p90_weeks DESC) AS rank_p90
+FROM wait_times_clean
+WHERE health_authority = 'Interior'
+  AND hospital         = 'All Facilities'
+  AND procedure_group <> 'All Procedures'
+  AND fiscal_year      = '2024/25'
+  AND quarter          = 'Q4'
+  AND p90_weeks IS NOT NULL
+ORDER BY rank_p90;
+```
+
+```{r}
+#| label: fig-ih
+#| fig-cap: "Interior Health, Q4 2024/25: procedures with the longest 90th-percentile wait. Labels show cases waiting at quarter end."
+ggplot(ih, aes(p90_weeks, reorder(procedure_group, p90_weeks))) +
+  geom_col(fill = "#3b6ea8") +
+  geom_text(aes(label = paste0(scales::comma(waiting), " waiting")),
+            hjust = -0.1, size = 3.5) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.3))) +
+  labs(x = "90th-percentile wait (weeks)", y = NULL) +
+  theme_minimal(base_size = 12)
+```
+
+Long waits and long waitlists point to different priorities. Tympanoplasty has the longest 90th-percentile wait but a small waitlist; hip and knee replacements have slightly shorter waits but far more patients waiting, so they carry the largest total backlog.
+
+## Limitations
+
+- Wait times describe patients whose surgery was **completed** in the quarter; patients still waiting are not reflected in the percentiles.
+- Suppressed small counts mean facility-level totals do not add up to the summary rows, and small hospitals are under-represented at the facility level.
+- The data measure "Wait Two" only (from the health authority's receipt of the booking form to surgery), not the wait to see a specialist.
+- Results may change when the Ministry restates historical data.
+
+```{r}
+#| label: disconnect
+#| echo: false
+dbDisconnect(con)
+```
