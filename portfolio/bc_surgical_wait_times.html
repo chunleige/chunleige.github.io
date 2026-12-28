@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Chunlei Ge">
+<meta name="dcterms.date" content="2026-12-01">
+
+<title>BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs – Chunlei (Ivyann) Ge</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../images/favicon.ico" rel="icon">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-21a630d0e1782516d456fd88ffbfd32a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c01774d4a1ccd92b0648e8821554c0ba.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-21a630d0e1782516d456fd88ffbfd32a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs – Chunlei (Ivyann) Ge">
+<meta property="og:description" content="Statistician and data scientist. PhD in Statistics, UBC Okanagan.">
+<meta property="og:image" content="https://chunleige.github.io/portfolio/bc_surgical_wait_times_files/figure-html/fig-volume-1.png">
+<meta property="og:site_name" content="Chunlei (Ivyann) Ge">
+<meta property="og:image:height" content="960">
+<meta property="og:image:width" content="1344">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Chunlei (Ivyann) Ge</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../portfolio.html"> 
+<span class="menu-text">Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../talks.html"> 
+<span class="menu-text">Talks</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:ivygecl@gmail.com"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/chunleige"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/chunlei-ge-40741969/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#summary" id="toc-summary" class="nav-link active" data-scroll-target="#summary">Summary</a></li>
+  <li><a href="#data" id="toc-data" class="nav-link" data-scroll-target="#data">Data</a>
+  <ul class="collapse">
+  <li><a href="#cleaning-in-sql-server" id="toc-cleaning-in-sql-server" class="nav-link" data-scroll-target="#cleaning-in-sql-server">Cleaning in SQL Server</a></li>
+  </ul></li>
+  <li><a href="#province-wide-trend" id="toc-province-wide-trend" class="nav-link" data-scroll-target="#province-wide-trend">1. Province-wide trend</a></li>
+  <li><a href="#year-over-year-change-window-function-lag" id="toc-year-over-year-change-window-function-lag" class="nav-link" data-scroll-target="#year-over-year-change-window-function-lag">2. Year-over-year change (window function <code>LAG</code>)</a></li>
+  <li><a href="#interior-health-longest-waits-by-procedure-window-function-rank" id="toc-interior-health-longest-waits-by-procedure-window-function-rank" class="nav-link" data-scroll-target="#interior-health-longest-waits-by-procedure-window-function-rank">3. Interior Health: longest waits by procedure (window function <code>RANK</code>)</a></li>
+  <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Chunlei Ge </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 1, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="cell" data-original.code="[&quot;library(DBI)&quot;,&quot;library(odbc)&quot;,&quot;library(ggplot2)&quot;,&quot;library(dplyr)&quot;,&quot;&quot;,&quot;# Use the newest &quot;ODBC Driver xx for SQL Server&quot; (not the old Native Client)&quot;,&quot;drv <- grep(&quot;^ODBC Driver [0-9]+ for SQL Server$&quot;,&quot;,&quot;            unique(odbc::odbcListDrivers()$name), value = TRUE)&quot;,&quot;drv <- drv[order(as.integer(gsub(&quot;\\D&quot;, &quot;&quot;, drv)))]&quot;,&quot;drv <- tail(drv, 1)&quot;,&quot;if (length(drv) == 0) stop(&quot;No 'ODBC Driver xx for SQL Server' installed&quot;)&quot;,&quot;&quot;,&quot;con <- dbConnect(&quot;,&quot;  odbc::odbc(),&quot;,&quot;  Driver   = drv,&quot;,&quot;  Server   = &quot;localhost\\SQLEXPRESS&quot;,&quot;,&quot;  Database = &quot;BCSurgWait&quot;,&quot;,&quot;  Trusted_Connection     = &quot;Yes&quot;,&quot;,&quot;  TrustServerCertificate = &quot;Yes&quot;&quot;,&quot;)&quot;]">
+<details class="code-fold">
+<summary>Show R setup and database connection</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(DBI)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(odbc)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Use the newest "ODBC Driver xx for SQL Server" (not the old Native Client)</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>drv <span class="ot">&lt;-</span> <span class="fu">grep</span>(<span class="st">"^ODBC Driver [0-9]+ for SQL Server$"</span>,</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>            <span class="fu">unique</span>(odbc<span class="sc">::</span><span class="fu">odbcListDrivers</span>()<span class="sc">$</span>name), <span class="at">value =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>drv <span class="ot">&lt;-</span> drv[<span class="fu">order</span>(<span class="fu">as.integer</span>(<span class="fu">gsub</span>(<span class="st">"</span><span class="sc">\\</span><span class="st">D"</span>, <span class="st">""</span>, drv)))]</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>drv <span class="ot">&lt;-</span> <span class="fu">tail</span>(drv, <span class="dv">1</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (<span class="fu">length</span>(drv) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">stop</span>(<span class="st">"No 'ODBC Driver xx for SQL Server' installed"</span>)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>con <span class="ot">&lt;-</span> <span class="fu">dbConnect</span>(</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>  odbc<span class="sc">::</span><span class="fu">odbc</span>(),</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>  <span class="at">Driver   =</span> drv,</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">Server   =</span> <span class="st">"localhost</span><span class="sc">\\</span><span class="st">SQLEXPRESS"</span>,</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>  <span class="at">Database =</span> <span class="st">"BCSurgWait"</span>,</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>  <span class="at">Trusted_Connection     =</span> <span class="st">"Yes"</span>,</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>  <span class="at">TrustServerCertificate =</span> <span class="st">"Yes"</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<ul>
+<li><strong>Pandemic shock.</strong> Completed scheduled surgeries in British Columbia fell by about 45% in Q1 2020/21 (36,642 vs 66,329 a year earlier), and the 90th-percentile wait rose to about 41 weeks in Q2–Q3 2020/21.</li>
+<li><strong>Capacity has recovered, but the waitlist has not shrunk.</strong> By 2024/25, quarterly volumes exceeded pre-pandemic levels (77,056 in Q1 2024/25, about 16% above Q1 2019/20) and the median wait was shorter than before the pandemic (about 6.3 vs 7.1 weeks). However, the 90th-percentile wait is back to about 31 weeks, no better than before, and about 95,600 cases were waiting at the end of 2024/25, roughly 10% more than at the end of 2018/19.</li>
+<li><strong>Interior Health backlogs.</strong> In Q4 2024/25, tympanoplasty had the longest 90th-percentile wait in Interior Health (85.8 weeks). Hip and knee replacements combine long waits (about 53 weeks at the 90th percentile) with the largest waitlists, so they affect the most patients.</li>
+</ul>
+</section>
+<section id="data" class="level2">
+<h2 class="anchored" data-anchor-id="data">Data</h2>
+<p>Source: <a href="https://catalogue.data.gov.bc.ca/">BC Surgical Wait Times</a>, Ministry of Health, quarterly file (fiscal years 2009/10 to 2024/25; 202,953 rows). Licence: Open Government Licence – British Columbia. The data cover scheduled (elective) inpatient and day surgery only.</p>
+<p>Key features of the data that shaped the analysis:</p>
+<ol type="1">
+<li><strong>Summary rows are mixed with detail rows</strong> (<code>All Health Authorities</code>, <code>All Facilities</code>, <code>All Procedures</code>). Summing the whole table would double-count cases, so each query selects one level explicitly.</li>
+<li><strong>Percentiles cannot be aggregated.</strong> The 50th and 90th percentile waits are computed by the Ministry at every level. This analysis uses the published summary rows instead of averaging percentiles.</li>
+<li><strong>Small counts are suppressed.</strong> Values below 5 appear as <code>&lt;5</code> (about 28% of rows for cases waiting and 29% for cases completed), and the wait times for those rows are suppressed too. Suppression is <strong>not random</strong>: it affects about 38% of rows in Northern Health versus about 25% in Fraser Health, because small rural hospitals perform few cases of each procedure. Dropping these rows would bias facility-level comparisons towards large urban hospitals.</li>
+<li><strong>A further 54 rows</strong> (Uterine Surgery and Rib Resection only) have suppressed wait times although 5 or more cases were completed. The rule behind this is not documented; these rows are left as missing.</li>
+<li>A zero is a real value: <code>0</code> completed cases (15,771 rows) means no surgeries that quarter, and a median wait of 0 weeks means half of the patients had surgery within the same week as booking.</li>
+</ol>
+<section id="cleaning-in-sql-server" class="level3">
+<h3 class="anchored" data-anchor-id="cleaning-in-sql-server">Cleaning in SQL Server</h3>
+<p>The raw file was loaded as text into a staging table, then validated and converted:</p>
+<div class="cell" data-original.code="[&quot;-- Validation: values that are neither numbers nor '<5' (result: 0 for all four columns)&quot;,&quot;SELECT COUNT(*) AS n_dirty&quot;,&quot;FROM raw_wait_times&quot;,&quot;WHERE (COMPLETED <> '<5' OR COMPLETED IS NULL)&quot;,&quot;  AND TRY_CAST(COMPLETED AS INT) IS NULL;&quot;,&quot;&quot;,&quot;-- Clean table: numeric types plus suppression flags&quot;,&quot;SELECT&quot;,&quot;    FISCAL_YEAR AS fiscal_year, QUARTER AS quarter,&quot;,&quot;    HEALTH_AUTHORITY AS health_authority, HOSPITAL_NAME AS hospital,&quot;,&quot;    PROCEDURE_GROUP AS procedure_group,&quot;,&quot;    TRY_CAST(WAITING   AS INT)              AS waiting,&quot;,&quot;    TRY_CAST(COMPLETED AS INT)              AS completed,&quot;,&quot;    TRY_CAST(PERCENTILE_COMP_50TH AS FLOAT) AS p50_weeks,&quot;,&quot;    TRY_CAST(PERCENTILE_COMP_90TH AS FLOAT) AS p90_weeks,&quot;,&quot;    CASE WHEN WAITING   = '<5' THEN 1 ELSE 0 END AS waiting_suppressed,&quot;,&quot;    CASE WHEN COMPLETED = '<5' THEN 1 ELSE 0 END AS completed_suppressed&quot;,&quot;INTO wait_times_clean&quot;,&quot;FROM raw_wait_times;&quot;]">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">-- Validation: values that are neither numbers nor '&lt;5' (result: 0 for all four columns)</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span> <span class="fu">COUNT</span>(<span class="op">*</span>) <span class="kw">AS</span> n_dirty</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> raw_wait_times</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span> (COMPLETED <span class="op">&lt;&gt;</span> <span class="st">'&lt;5'</span> <span class="kw">OR</span> COMPLETED <span class="kw">IS</span> <span class="kw">NULL</span>)</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> TRY_CAST(COMPLETED <span class="kw">AS</span> <span class="dt">INT</span>) <span class="kw">IS</span> <span class="kw">NULL</span>;</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">-- Clean table: numeric types plus suppression flags</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>    FISCAL_YEAR <span class="kw">AS</span> fiscal_year, QUARTER <span class="kw">AS</span> quarter,</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>    HEALTH_AUTHORITY <span class="kw">AS</span> health_authority, HOSPITAL_NAME <span class="kw">AS</span> hospital,</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>    PROCEDURE_GROUP <span class="kw">AS</span> procedure_group,</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>    TRY_CAST(WAITING   <span class="kw">AS</span> <span class="dt">INT</span>)              <span class="kw">AS</span> waiting,</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>    TRY_CAST(COMPLETED <span class="kw">AS</span> <span class="dt">INT</span>)              <span class="kw">AS</span> completed,</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>    TRY_CAST(PERCENTILE_COMP_50TH <span class="kw">AS</span> <span class="dt">FLOAT</span>) <span class="kw">AS</span> p50_weeks,</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>    TRY_CAST(PERCENTILE_COMP_90TH <span class="kw">AS</span> <span class="dt">FLOAT</span>) <span class="kw">AS</span> p90_weeks,</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">CASE</span> <span class="cf">WHEN</span> WAITING   <span class="op">=</span> <span class="st">'&lt;5'</span> <span class="cf">THEN</span> <span class="dv">1</span> <span class="cf">ELSE</span> <span class="dv">0</span> <span class="cf">END</span> <span class="kw">AS</span> waiting_suppressed,</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">CASE</span> <span class="cf">WHEN</span> COMPLETED <span class="op">=</span> <span class="st">'&lt;5'</span> <span class="cf">THEN</span> <span class="dv">1</span> <span class="cf">ELSE</span> <span class="dv">0</span> <span class="cf">END</span> <span class="kw">AS</span> completed_suppressed</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="kw">INTO</span> wait_times_clean</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> raw_wait_times;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+</section>
+</section>
+<section id="province-wide-trend" class="level2">
+<h2 class="anchored" data-anchor-id="province-wide-trend">1. Province-wide trend</h2>
+<div class="cell" data-output.var="prov" data-original.code="[&quot;SELECT fiscal_year, quarter, completed, waiting, p50_weeks, p90_weeks&quot;,&quot;FROM wait_times_clean&quot;,&quot;WHERE health_authority = 'All Health Authorities'&quot;,&quot;  AND hospital         = 'All Facilities'&quot;,&quot;  AND procedure_group  = 'All Procedures'&quot;,&quot;ORDER BY fiscal_year, quarter;&quot;]">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span> fiscal_year, quarter, completed, waiting, p50_weeks, p90_weeks</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> wait_times_clean</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span> health_authority <span class="op">=</span> <span class="st">'All Health Authorities'</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> hospital         <span class="op">=</span> <span class="st">'All Facilities'</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> procedure_group  <span class="op">=</span> <span class="st">'All Procedures'</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span> fiscal_year, quarter;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div class="cell" data-original.code="[&quot;prov <- prov |>&quot;,&quot;  mutate(period = factor(paste(fiscal_year, quarter),&quot;,&quot;                         levels = paste(fiscal_year, quarter)))&quot;,&quot;&quot;,&quot;prov_long <- bind_rows(&quot;,&quot;  transmute(prov, period, measure = &quot;Completed in quarter&quot;, value = completed),&quot;,&quot;  transmute(prov, period, measure = &quot;Waiting at quarter end&quot;, value = waiting)&quot;,&quot;)&quot;,&quot;&quot;,&quot;covid <- which(prov$fiscal_year == &quot;2020/21&quot; &amp; prov$quarter == &quot;Q1&quot;)&quot;,&quot;brk   <- levels(prov$period)[grepl(&quot;Q1$&quot;, levels(prov$period))]&quot;,&quot;&quot;,&quot;ggplot(prov_long, aes(period, value, colour = measure, group = measure)) +&quot;,&quot;  annotate(&quot;rect&quot;, xmin = covid - 0.5, xmax = covid + 0.5,&quot;,&quot;           ymin = -Inf, ymax = Inf, alpha = 0.15) +&quot;,&quot;  geom_line(linewidth = 0.9) +&quot;,&quot;  scale_x_discrete(breaks = brk, labels = sub(&quot; Q1&quot;, &quot;&quot;, brk)) +&quot;,&quot;  scale_y_continuous(labels = scales::comma) +&quot;,&quot;  labs(x = &quot;Fiscal year&quot;, y = &quot;Cases&quot;, colour = NULL) +&quot;,&quot;  theme_minimal(base_size = 12) +&quot;,&quot;  theme(legend.position = &quot;top&quot;,&quot;,&quot;        axis.text.x = element_text(angle = 45, hjust = 1))&quot;]">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>prov <span class="ot">&lt;-</span> prov <span class="sc">|&gt;</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">period =</span> <span class="fu">factor</span>(<span class="fu">paste</span>(fiscal_year, quarter),</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>                         <span class="at">levels =</span> <span class="fu">paste</span>(fiscal_year, quarter)))</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>prov_long <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(prov, period, <span class="at">measure =</span> <span class="st">"Completed in quarter"</span>, <span class="at">value =</span> completed),</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(prov, period, <span class="at">measure =</span> <span class="st">"Waiting at quarter end"</span>, <span class="at">value =</span> waiting)</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>covid <span class="ot">&lt;-</span> <span class="fu">which</span>(prov<span class="sc">$</span>fiscal_year <span class="sc">==</span> <span class="st">"2020/21"</span> <span class="sc">&amp;</span> prov<span class="sc">$</span>quarter <span class="sc">==</span> <span class="st">"Q1"</span>)</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>brk   <span class="ot">&lt;-</span> <span class="fu">levels</span>(prov<span class="sc">$</span>period)[<span class="fu">grepl</span>(<span class="st">"Q1$"</span>, <span class="fu">levels</span>(prov<span class="sc">$</span>period))]</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(prov_long, <span class="fu">aes</span>(period, value, <span class="at">colour =</span> measure, <span class="at">group =</span> measure)) <span class="sc">+</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">"rect"</span>, <span class="at">xmin =</span> covid <span class="sc">-</span> <span class="fl">0.5</span>, <span class="at">xmax =</span> covid <span class="sc">+</span> <span class="fl">0.5</span>,</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>           <span class="at">ymin =</span> <span class="sc">-</span><span class="cn">Inf</span>, <span class="at">ymax =</span> <span class="cn">Inf</span>, <span class="at">alpha =</span> <span class="fl">0.15</span>) <span class="sc">+</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_discrete</span>(<span class="at">breaks =</span> brk, <span class="at">labels =</span> <span class="fu">sub</span>(<span class="st">" Q1"</span>, <span class="st">""</span>, brk)) <span class="sc">+</span></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span>comma) <span class="sc">+</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Fiscal year"</span>, <span class="at">y =</span> <span class="st">"Cases"</span>, <span class="at">colour =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>) <span class="sc">+</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"top"</span>,</span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>        <span class="at">axis.text.x =</span> <span class="fu">element_text</span>(<span class="at">angle =</span> <span class="dv">45</span>, <span class="at">hjust =</span> <span class="dv">1</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div id="fig-volume" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-volume-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="bc_surgical_wait_times_files/figure-html/fig-volume-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-volume-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Completed surgeries per quarter and cases waiting at quarter end, British Columbia.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell" data-original.code="[&quot;prov_wait <- bind_rows(&quot;,&quot;  transmute(prov, period, measure = &quot;Median (50th percentile)&quot;, weeks = p50_weeks),&quot;,&quot;  transmute(prov, period, measure = &quot;90th percentile&quot;, weeks = p90_weeks)&quot;,&quot;)&quot;,&quot;&quot;,&quot;ggplot(prov_wait, aes(period, weeks, colour = measure, group = measure)) +&quot;,&quot;  annotate(&quot;rect&quot;, xmin = covid - 0.5, xmax = covid + 0.5,&quot;,&quot;           ymin = -Inf, ymax = Inf, alpha = 0.15) +&quot;,&quot;  geom_line(linewidth = 0.9) +&quot;,&quot;  scale_x_discrete(breaks = brk, labels = sub(&quot; Q1&quot;, &quot;&quot;, brk)) +&quot;,&quot;  labs(x = &quot;Fiscal year&quot;, y = &quot;Weeks&quot;, colour = NULL) +&quot;,&quot;  theme_minimal(base_size = 12) +&quot;,&quot;  theme(legend.position = &quot;top&quot;,&quot;,&quot;        axis.text.x = element_text(angle = 45, hjust = 1))&quot;]">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>prov_wait <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(prov, period, <span class="at">measure =</span> <span class="st">"Median (50th percentile)"</span>, <span class="at">weeks =</span> p50_weeks),</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(prov, period, <span class="at">measure =</span> <span class="st">"90th percentile"</span>, <span class="at">weeks =</span> p90_weeks)</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(prov_wait, <span class="fu">aes</span>(period, weeks, <span class="at">colour =</span> measure, <span class="at">group =</span> measure)) <span class="sc">+</span></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">"rect"</span>, <span class="at">xmin =</span> covid <span class="sc">-</span> <span class="fl">0.5</span>, <span class="at">xmax =</span> covid <span class="sc">+</span> <span class="fl">0.5</span>,</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>           <span class="at">ymin =</span> <span class="sc">-</span><span class="cn">Inf</span>, <span class="at">ymax =</span> <span class="cn">Inf</span>, <span class="at">alpha =</span> <span class="fl">0.15</span>) <span class="sc">+</span></span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_discrete</span>(<span class="at">breaks =</span> brk, <span class="at">labels =</span> <span class="fu">sub</span>(<span class="st">" Q1"</span>, <span class="st">""</span>, brk)) <span class="sc">+</span></span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Fiscal year"</span>, <span class="at">y =</span> <span class="st">"Weeks"</span>, <span class="at">colour =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>) <span class="sc">+</span></span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"top"</span>,</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>        <span class="at">axis.text.x =</span> <span class="fu">element_text</span>(<span class="at">angle =</span> <span class="dv">45</span>, <span class="at">hjust =</span> <span class="dv">1</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div id="fig-wait" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-wait-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="bc_surgical_wait_times_files/figure-html/fig-wait-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-wait-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Median and 90th-percentile wait for completed surgeries, British Columbia.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>The shaded quarter is Q1 2020/21, when elective surgeries were postponed.</p>
+</section>
+<section id="year-over-year-change-window-function-lag" class="level2">
+<h2 class="anchored" data-anchor-id="year-over-year-change-window-function-lag">2. Year-over-year change (window function <code>LAG</code>)</h2>
+<p>Comparing each quarter with the same quarter of the previous year removes seasonal differences between quarters.</p>
+<div class="cell" data-output.var="yoy" data-original.code="[&quot;WITH prov AS (&quot;,&quot;    SELECT fiscal_year, quarter, completed&quot;,&quot;    FROM wait_times_clean&quot;,&quot;    WHERE health_authority = 'All Health Authorities'&quot;,&quot;      AND hospital         = 'All Facilities'&quot;,&quot;      AND procedure_group  = 'All Procedures'&quot;,&quot;)&quot;,&quot;SELECT&quot;,&quot;    fiscal_year,&quot;,&quot;    quarter,&quot;,&quot;    completed,&quot;,&quot;    LAG(completed) OVER (PARTITION BY quarter ORDER BY fiscal_year) AS completed_last_year,&quot;,&quot;    completed - LAG(completed) OVER (PARTITION BY quarter ORDER BY fiscal_year) AS yoy_change&quot;,&quot;FROM prov&quot;,&quot;WHERE fiscal_year >= '2018/19'&quot;,&quot;ORDER BY fiscal_year, quarter;&quot;]">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="kw">WITH</span> prov <span class="kw">AS</span> (</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">SELECT</span> fiscal_year, quarter, completed</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="kw">FROM</span> wait_times_clean</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    <span class="kw">WHERE</span> health_authority <span class="op">=</span> <span class="st">'All Health Authorities'</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>      <span class="kw">AND</span> hospital         <span class="op">=</span> <span class="st">'All Facilities'</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>      <span class="kw">AND</span> procedure_group  <span class="op">=</span> <span class="st">'All Procedures'</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>    fiscal_year,</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>    quarter,</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>    completed,</span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">LAG</span>(completed) <span class="kw">OVER</span> (<span class="kw">PARTITION</span> <span class="kw">BY</span> quarter <span class="kw">ORDER</span> <span class="kw">BY</span> fiscal_year) <span class="kw">AS</span> completed_last_year,</span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>    completed <span class="op">-</span> <span class="fu">LAG</span>(completed) <span class="kw">OVER</span> (<span class="kw">PARTITION</span> <span class="kw">BY</span> quarter <span class="kw">ORDER</span> <span class="kw">BY</span> fiscal_year) <span class="kw">AS</span> yoy_change</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> prov</span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span> fiscal_year <span class="op">&gt;=</span> <span class="st">'2018/19'</span></span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span> fiscal_year, quarter;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div class="cell" data-original.code="[&quot;yoy |>&quot;,&quot;  filter(fiscal_year >= &quot;2019/20&quot;) |>&quot;,&quot;  mutate(pct_change = round(100 * yoy_change / completed_last_year, 1)) |>&quot;,&quot;  knitr::kable(format.args = list(big.mark = &quot;,&quot;),&quot;,&quot;               col.names = c(&quot;Fiscal year&quot;, &quot;Quarter&quot;, &quot;Completed&quot;,&quot;,&quot;                             &quot;Same quarter last year&quot;, &quot;Change&quot;, &quot;Change (%)&quot;))&quot;]">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>yoy <span class="sc">|&gt;</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(fiscal_year <span class="sc">&gt;=</span> <span class="st">"2019/20"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">pct_change =</span> <span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> yoy_change <span class="sc">/</span> completed_last_year, <span class="dv">1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="at">format.args =</span> <span class="fu">list</span>(<span class="at">big.mark =</span> <span class="st">","</span>),</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>               <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Fiscal year"</span>, <span class="st">"Quarter"</span>, <span class="st">"Completed"</span>,</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>                             <span class="st">"Same quarter last year"</span>, <span class="st">"Change"</span>, <span class="st">"Change (%)"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div id="tbl-yoy" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;yoy |>&quot;,&quot;  filter(fiscal_year >= &quot;2019/20&quot;) |>&quot;,&quot;  mutate(pct_change = round(100 * yoy_change / completed_last_year, 1)) |>&quot;,&quot;  knitr::kable(format.args = list(big.mark = &quot;,&quot;),&quot;,&quot;               col.names = c(&quot;Fiscal year&quot;, &quot;Quarter&quot;, &quot;Completed&quot;,&quot;,&quot;                             &quot;Same quarter last year&quot;, &quot;Change&quot;, &quot;Change (%)&quot;))&quot;]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-yoy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Completed surgeries compared with the same quarter one year earlier, 2019/20 onwards.
+</figcaption>
+<div aria-describedby="tbl-yoy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="cell caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 11%">
+<col style="width: 13%">
+<col style="width: 31%">
+<col style="width: 11%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Fiscal year</th>
+<th style="text-align: left;">Quarter</th>
+<th style="text-align: right;">Completed</th>
+<th style="text-align: right;">Same quarter last year</th>
+<th style="text-align: right;">Change</th>
+<th style="text-align: right;">Change (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2019/20</td>
+<td style="text-align: left;">Q1</td>
+<td style="text-align: right;">66,329</td>
+<td style="text-align: right;">65,553</td>
+<td style="text-align: right;">776</td>
+<td style="text-align: right;">1.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2019/20</td>
+<td style="text-align: left;">Q2</td>
+<td style="text-align: right;">59,547</td>
+<td style="text-align: right;">56,381</td>
+<td style="text-align: right;">3,166</td>
+<td style="text-align: right;">5.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2019/20</td>
+<td style="text-align: left;">Q3</td>
+<td style="text-align: right;">63,879</td>
+<td style="text-align: right;">63,132</td>
+<td style="text-align: right;">747</td>
+<td style="text-align: right;">1.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2019/20</td>
+<td style="text-align: left;">Q4</td>
+<td style="text-align: right;">58,448</td>
+<td style="text-align: right;">63,718</td>
+<td style="text-align: right;">-5,270</td>
+<td style="text-align: right;">-8.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2020/21</td>
+<td style="text-align: left;">Q1</td>
+<td style="text-align: right;">36,642</td>
+<td style="text-align: right;">66,329</td>
+<td style="text-align: right;">-29,687</td>
+<td style="text-align: right;">-44.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2020/21</td>
+<td style="text-align: left;">Q2</td>
+<td style="text-align: right;">62,687</td>
+<td style="text-align: right;">59,547</td>
+<td style="text-align: right;">3,140</td>
+<td style="text-align: right;">5.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2020/21</td>
+<td style="text-align: left;">Q3</td>
+<td style="text-align: right;">65,613</td>
+<td style="text-align: right;">63,879</td>
+<td style="text-align: right;">1,734</td>
+<td style="text-align: right;">2.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2020/21</td>
+<td style="text-align: left;">Q4</td>
+<td style="text-align: right;">70,667</td>
+<td style="text-align: right;">58,448</td>
+<td style="text-align: right;">12,219</td>
+<td style="text-align: right;">20.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2021/22</td>
+<td style="text-align: left;">Q1</td>
+<td style="text-align: right;">69,190</td>
+<td style="text-align: right;">36,642</td>
+<td style="text-align: right;">32,548</td>
+<td style="text-align: right;">88.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2021/22</td>
+<td style="text-align: left;">Q2</td>
+<td style="text-align: right;">61,914</td>
+<td style="text-align: right;">62,687</td>
+<td style="text-align: right;">-773</td>
+<td style="text-align: right;">-1.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2021/22</td>
+<td style="text-align: left;">Q3</td>
+<td style="text-align: right;">62,093</td>
+<td style="text-align: right;">65,613</td>
+<td style="text-align: right;">-3,520</td>
+<td style="text-align: right;">-5.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2021/22</td>
+<td style="text-align: left;">Q4</td>
+<td style="text-align: right;">61,520</td>
+<td style="text-align: right;">70,667</td>
+<td style="text-align: right;">-9,147</td>
+<td style="text-align: right;">-12.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2022/23</td>
+<td style="text-align: left;">Q1</td>
+<td style="text-align: right;">70,391</td>
+<td style="text-align: right;">69,190</td>
+<td style="text-align: right;">1,201</td>
+<td style="text-align: right;">1.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2022/23</td>
+<td style="text-align: left;">Q2</td>
+<td style="text-align: right;">61,642</td>
+<td style="text-align: right;">61,914</td>
+<td style="text-align: right;">-272</td>
+<td style="text-align: right;">-0.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2022/23</td>
+<td style="text-align: left;">Q3</td>
+<td style="text-align: right;">64,911</td>
+<td style="text-align: right;">62,093</td>
+<td style="text-align: right;">2,818</td>
+<td style="text-align: right;">4.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2022/23</td>
+<td style="text-align: left;">Q4</td>
+<td style="text-align: right;">70,588</td>
+<td style="text-align: right;">61,520</td>
+<td style="text-align: right;">9,068</td>
+<td style="text-align: right;">14.7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">Q1</td>
+<td style="text-align: right;">71,614</td>
+<td style="text-align: right;">70,391</td>
+<td style="text-align: right;">1,223</td>
+<td style="text-align: right;">1.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">Q2</td>
+<td style="text-align: right;">64,805</td>
+<td style="text-align: right;">61,642</td>
+<td style="text-align: right;">3,163</td>
+<td style="text-align: right;">5.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">Q3</td>
+<td style="text-align: right;">67,765</td>
+<td style="text-align: right;">64,911</td>
+<td style="text-align: right;">2,854</td>
+<td style="text-align: right;">4.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">Q4</td>
+<td style="text-align: right;">73,593</td>
+<td style="text-align: right;">70,588</td>
+<td style="text-align: right;">3,005</td>
+<td style="text-align: right;">4.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2024/25</td>
+<td style="text-align: left;">Q1</td>
+<td style="text-align: right;">77,056</td>
+<td style="text-align: right;">71,614</td>
+<td style="text-align: right;">5,442</td>
+<td style="text-align: right;">7.6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2024/25</td>
+<td style="text-align: left;">Q2</td>
+<td style="text-align: right;">67,127</td>
+<td style="text-align: right;">64,805</td>
+<td style="text-align: right;">2,322</td>
+<td style="text-align: right;">3.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2024/25</td>
+<td style="text-align: left;">Q3</td>
+<td style="text-align: right;">71,928</td>
+<td style="text-align: right;">67,765</td>
+<td style="text-align: right;">4,163</td>
+<td style="text-align: right;">6.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2024/25</td>
+<td style="text-align: left;">Q4</td>
+<td style="text-align: right;">73,117</td>
+<td style="text-align: right;">73,593</td>
+<td style="text-align: right;">-476</td>
+<td style="text-align: right;">-0.6</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section id="interior-health-longest-waits-by-procedure-window-function-rank" class="level2">
+<h2 class="anchored" data-anchor-id="interior-health-longest-waits-by-procedure-window-function-rank">3. Interior Health: longest waits by procedure (window function <code>RANK</code>)</h2>
+<div class="cell" data-output.var="ih" data-original.code="[&quot;SELECT TOP 10&quot;,&quot;    procedure_group,&quot;,&quot;    waiting,&quot;,&quot;    p90_weeks,&quot;,&quot;    RANK() OVER (ORDER BY p90_weeks DESC) AS rank_p90&quot;,&quot;FROM wait_times_clean&quot;,&quot;WHERE health_authority = 'Interior'&quot;,&quot;  AND hospital         = 'All Facilities'&quot;,&quot;  AND procedure_group <> 'All Procedures'&quot;,&quot;  AND fiscal_year      = '2024/25'&quot;,&quot;  AND quarter          = 'Q4'&quot;,&quot;  AND p90_weeks IS NOT NULL&quot;,&quot;ORDER BY rank_p90;&quot;]">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span> TOP <span class="dv">10</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    procedure_group,</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    waiting,</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    p90_weeks,</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">RANK</span>() <span class="kw">OVER</span> (<span class="kw">ORDER</span> <span class="kw">BY</span> p90_weeks <span class="kw">DESC</span>) <span class="kw">AS</span> rank_p90</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> wait_times_clean</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span> health_authority <span class="op">=</span> <span class="st">'Interior'</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> hospital         <span class="op">=</span> <span class="st">'All Facilities'</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> procedure_group <span class="op">&lt;&gt;</span> <span class="st">'All Procedures'</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> fiscal_year      <span class="op">=</span> <span class="st">'2024/25'</span></span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> quarter          <span class="op">=</span> <span class="st">'Q4'</span></span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> p90_weeks <span class="kw">IS</span> <span class="kw">NOT</span> <span class="kw">NULL</span></span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span> rank_p90;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div class="cell" data-original.code="[&quot;ggplot(ih, aes(p90_weeks, reorder(procedure_group, p90_weeks))) +&quot;,&quot;  geom_col(fill = &quot;#3b6ea8&quot;) +&quot;,&quot;  geom_text(aes(label = paste0(scales::comma(waiting), &quot; waiting&quot;)),&quot;,&quot;            hjust = -0.1, size = 3.5) +&quot;,&quot;  scale_x_continuous(expand = expansion(mult = c(0, 0.3))) +&quot;,&quot;  labs(x = &quot;90th-percentile wait (weeks)&quot;, y = NULL) +&quot;,&quot;  theme_minimal(base_size = 12)&quot;]">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(ih, <span class="fu">aes</span>(p90_weeks, <span class="fu">reorder</span>(procedure_group, p90_weeks))) <span class="sc">+</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">"#3b6ea8"</span>) <span class="sc">+</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">paste0</span>(scales<span class="sc">::</span><span class="fu">comma</span>(waiting), <span class="st">" waiting"</span>)),</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>            <span class="at">hjust =</span> <span class="sc">-</span><span class="fl">0.1</span>, <span class="at">size =</span> <span class="fl">3.5</span>) <span class="sc">+</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">mult =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">0.3</span>))) <span class="sc">+</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"90th-percentile wait (weeks)"</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div id="fig-ih" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ih-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="bc_surgical_wait_times_files/figure-html/fig-ih-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ih-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Interior Health, Q4 2024/25: procedures with the longest 90th-percentile wait. Labels show cases waiting at quarter end.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Long waits and long waitlists point to different priorities. Tympanoplasty has the longest 90th-percentile wait but a small waitlist; hip and knee replacements have slightly shorter waits but far more patients waiting, so they carry the largest total backlog.</p>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<ul>
+<li>Wait times describe patients whose surgery was <strong>completed</strong> in the quarter; patients still waiting are not reflected in the percentiles.</li>
+<li>Suppressed small counts mean facility-level totals do not add up to the summary rows, and small hospitals are under-represented at the facility level.</li>
+<li>The data measure “Wait Two” only (from the health authority’s receipt of the booking form to surgery), not the wait to see a specialist.</li>
+<li>Results may change when the Ministry restates historical data.</li>
+</ul>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/chunleige\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Chunlei Ge</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Made with <a href="https://quarto.org">Quarto</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

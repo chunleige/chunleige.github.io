@@ -1,43 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://chunleige.github.io/portfolio/phd-research.html</loc>
-    <lastmod>2026-12-28T00:57:43.502Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chunleige.github.io/portfolio/sales-dashboard.html</loc>
-    <lastmod>2026-12-28T00:57:43.502Z</lastmod>
+    <loc>https://chunleige.github.io/talks.html</loc>
+    <lastmod>2026-12-28T00:52:41.825Z</lastmod>
   </url>
   <url>
     <loc>https://chunleige.github.io/publications.html</loc>
-    <lastmod>2026-12-28T00:57:43.544Z</lastmod>
+    <lastmod>2026-12-28T00:52:41.819Z</lastmod>
   </url>
   <url>
-    <loc>https://chunleige.github.io/cv.html</loc>
-    <lastmod>2026-12-28T00:57:43.494Z</lastmod>
+    <loc>https://chunleige.github.io/portfolio/sales-dashboard.html</loc>
+    <lastmod>2026-12-28T00:52:41.778Z</lastmod>
   </url>
   <url>
-    <loc>https://chunleige.github.io/research.html</loc>
-    <lastmod>2026-12-28T00:57:43.544Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chunleige.github.io/talks.html</loc>
-    <lastmod>2026-12-28T00:57:43.544Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chunleige.github.io/portfolio.html</loc>
-    <lastmod>2026-12-28T00:57:43.500Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chunleige.github.io/index.html</loc>
-    <lastmod>2026-12-28T00:57:43.500Z</lastmod>
+    <loc>https://chunleige.github.io/portfolio/bc_surgical_wait_times.html</loc>
+    <lastmod>2026-12-28T03:36:24.377Z</lastmod>
   </url>
   <url>
     <loc>https://chunleige.github.io/portfolio/actg175-survival.html</loc>
-    <lastmod>2026-12-28T00:57:43.501Z</lastmod>
+    <lastmod>2026-12-28T00:52:41.775Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chunleige.github.io/cv.html</loc>
+    <lastmod>2026-12-28T00:52:41.697Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chunleige.github.io/index.html</loc>
+    <lastmod>2026-12-28T00:52:41.775Z</lastmod>
   </url>
   <url>
     <loc>https://chunleige.github.io/portfolio/bc-wildfire-2024.html</loc>
-    <lastmod>2026-12-28T00:57:43.502Z</lastmod>
+    <lastmod>2026-12-28T00:52:41.775Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chunleige.github.io/portfolio/phd-research.html</loc>
+    <lastmod>2026-12-28T00:52:41.778Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chunleige.github.io/portfolio.html</loc>
+    <lastmod>2026-12-28T00:52:41.775Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chunleige.github.io/research.html</loc>
+    <lastmod>2026-12-28T00:52:41.825Z</lastmod>
   </url>
 </urlset>

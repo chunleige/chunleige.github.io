@@ -1,24 +1,10 @@
 [
   {
-    "objectID": "portfolio/phd-research.html",
-    "href": "portfolio/phd-research.html",
-    "title": "Curve Estimation from Sparse Data",
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks",
     "section": "",
-    "text": "My PhD work developed statistical methods that combine differential equations with local polynomial regression, so that curves can be estimated accurately even where data are sparse.\nHighlights\n\nBuilt a unified estimation framework covering exponential, quasi-exponential, linear, nonlinear and higher-order ODE models\nProved lower asymptotic bias than standard local polynomial estimators at comparable variance\nRan extensive simulation studies under uniform and sparse designs\nApplied the methods to firebrand burning-rate data, Korean influenza surveillance data and tumour growth\n\nRead more on the Research page →\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "portfolio/sales-dashboard.html",
-    "href": "portfolio/sales-dashboard.html",
-    "title": "Sales Dashboard",
-    "section": "",
-    "text": "An interactive sales dashboard for an electronics retailer, built on a simulated business dataset and designed to work like a real analytics tool.\nOpen the live dashboard ↗"
-  },
-  {
-    "objectID": "portfolio/sales-dashboard.html#features",
-    "href": "portfolio/sales-dashboard.html#features",
-    "title": "Sales Dashboard",
-    "section": "Features",
-    "text": "Features\n\nKPIs at a glance: total revenue, number of customers, units sold\nInteractive charts: revenue over time, sales by region, top products and top customers\nBuilt with R, Flexdashboard, Plotly and ggplot2"
+    "text": "Jul 2026PhD thesis defence, University of British Columbia (Okanagan), Kelowna, BC\n\n\nJul 2025Maud Menten Institute HQP Summit, University of Alberta, Edmonton, AB\n\n\nJun 2025WNAR Annual Meeting (Western North American Region of the International Biometric Society), Whistler, BC\n\n\nMay 2025Statistical Society of Canada (SSC) Annual Meeting, University of Saskatchewan, Saskatoon, SK\n\n\nJun 2024Canadian Statistics Student Conference (CSSC), Memorial University, St. John’s, NL\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "publications.html",
@@ -56,123 +42,67 @@
     "text": "Thesis\n\nDifferential Equation-Constrained Local Polynomial Regression Models PhD thesis, University of British Columbia (Okanagan), 2026. Supervisor: Dr. W. John Braun."
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
+    "objectID": "portfolio/sales-dashboard.html",
+    "href": "portfolio/sales-dashboard.html",
+    "title": "Sales Dashboard",
     "section": "",
-    "text": "PhD in Mathematics (Statistics), University of British Columbia (Okanagan), Kelowna, BC Sep 2020 – Sep 2026\n\nThesis: Differential Equation-Constrained Local Polynomial Regression Models. Supervisor: Dr. W. John Braun.\n\nMA in Statistics, York University, Toronto, ON 2015"
+    "text": "An interactive sales dashboard for an electronics retailer, built on a simulated business dataset and designed to work like a real analytics tool.\nOpen the live dashboard ↗"
   },
   {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "Curriculum Vitae",
+    "objectID": "portfolio/sales-dashboard.html#features",
+    "href": "portfolio/sales-dashboard.html#features",
+    "title": "Sales Dashboard",
+    "section": "Features",
+    "text": "Features\n\nKPIs at a glance: total revenue, number of customers, units sold\nInteractive charts: revenue over time, sales by region, top products and top customers\nBuilt with R, Flexdashboard, Plotly and ggplot2"
+  },
+  {
+    "objectID": "portfolio/bc_surgical_wait_times.html",
+    "href": "portfolio/bc_surgical_wait_times.html",
+    "title": "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs",
     "section": "",
-    "text": "PhD in Mathematics (Statistics), University of British Columbia (Okanagan), Kelowna, BC Sep 2020 – Sep 2026\n\nThesis: Differential Equation-Constrained Local Polynomial Regression Models. Supervisor: Dr. W. John Braun.\n\nMA in Statistics, York University, Toronto, ON 2015"
+    "text": "Show R setup and database connection\nlibrary(DBI)\nlibrary(odbc)\nlibrary(ggplot2)\nlibrary(dplyr)\n\n# Use the newest \"ODBC Driver xx for SQL Server\" (not the old Native Client)\ndrv &lt;- grep(\"^ODBC Driver [0-9]+ for SQL Server$\",\n            unique(odbc::odbcListDrivers()$name), value = TRUE)\ndrv &lt;- drv[order(as.integer(gsub(\"\\\\D\", \"\", drv)))]\ndrv &lt;- tail(drv, 1)\nif (length(drv) == 0) stop(\"No 'ODBC Driver xx for SQL Server' installed\")\n\ncon &lt;- dbConnect(\n  odbc::odbc(),\n  Driver   = drv,\n  Server   = \"localhost\\\\SQLEXPRESS\",\n  Database = \"BCSurgWait\",\n  Trusted_Connection     = \"Yes\",\n  TrustServerCertificate = \"Yes\"\n)"
   },
   {
-    "objectID": "cv.html#experience",
-    "href": "cv.html#experience",
-    "title": "Curriculum Vitae",
-    "section": "Experience",
-    "text": "Experience\n\nStatistical Consultant, Skytrac, Kelowna, BC Sep 2026 – present\n\n\nLead the statistical design and analysis for design-of-experiments investigations of an aerospace communications product, working with engineering and management teams\nDesigned a split-plot screening experiment and wrote the design document, which serves as a statistical analysis plan: pre-specified analysis model and reference levels, randomization scheme and balance checks, and explicit assumptions and limitations\n\n\nGraduate Research Assistant, University of British Columbia (Okanagan) 2020 – 2026\n\n\nDeveloped differential equation-constrained nonparametric regression methods for sparse data, with theory, simulation studies and software in R\nApplied the methods to fire-science, epidemic surveillance and tumour-growth data\nWrote one journal article, one conference paper and four preprints, and presented at four national and regional conferences\n\n\nGraduate Teaching Assistant, University of British Columbia (Okanagan) 2020 – 2026\n\n\nTaught and supported undergraduate courses in mathematics, statistics and data science"
+    "objectID": "portfolio/bc_surgical_wait_times.html#summary",
+    "href": "portfolio/bc_surgical_wait_times.html#summary",
+    "title": "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs",
+    "section": "Summary",
+    "text": "Summary\n\nPandemic shock. Completed scheduled surgeries in British Columbia fell by about 45% in Q1 2020/21 (36,642 vs 66,329 a year earlier), and the 90th-percentile wait rose to about 41 weeks in Q2–Q3 2020/21.\nCapacity has recovered, but the waitlist has not shrunk. By 2024/25, quarterly volumes exceeded pre-pandemic levels (77,056 in Q1 2024/25, about 16% above Q1 2019/20) and the median wait was shorter than before the pandemic (about 6.3 vs 7.1 weeks). However, the 90th-percentile wait is back to about 31 weeks, no better than before, and about 95,600 cases were waiting at the end of 2024/25, roughly 10% more than at the end of 2018/19.\nInterior Health backlogs. In Q4 2024/25, tympanoplasty had the longest 90th-percentile wait in Interior Health (85.8 weeks). Hip and knee replacements combine long waits (about 53 weeks at the 90th percentile) with the largest waitlists, so they affect the most patients."
   },
   {
-    "objectID": "cv.html#skills",
-    "href": "cv.html#skills",
-    "title": "Curriculum Vitae",
-    "section": "Skills",
-    "text": "Skills\nStatistics: statistical modelling, nonparametric and local polynomial regression, differential-equation models, simulation studies, epidemic (SIR) modelling, bandwidth selection\nProgramming: R, Python, SAS, SQL, Git\nCommunication & tools: LaTeX, Quarto / R Markdown, Shiny / Flexdashboard, data visualization"
+    "objectID": "portfolio/bc_surgical_wait_times.html#data",
+    "href": "portfolio/bc_surgical_wait_times.html#data",
+    "title": "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs",
+    "section": "Data",
+    "text": "Data\nSource: BC Surgical Wait Times, Ministry of Health, quarterly file (fiscal years 2009/10 to 2024/25; 202,953 rows). Licence: Open Government Licence – British Columbia. The data cover scheduled (elective) inpatient and day surgery only.\nKey features of the data that shaped the analysis:\n\nSummary rows are mixed with detail rows (All Health Authorities, All Facilities, All Procedures). Summing the whole table would double-count cases, so each query selects one level explicitly.\nPercentiles cannot be aggregated. The 50th and 90th percentile waits are computed by the Ministry at every level. This analysis uses the published summary rows instead of averaging percentiles.\nSmall counts are suppressed. Values below 5 appear as &lt;5 (about 28% of rows for cases waiting and 29% for cases completed), and the wait times for those rows are suppressed too. Suppression is not random: it affects about 38% of rows in Northern Health versus about 25% in Fraser Health, because small rural hospitals perform few cases of each procedure. Dropping these rows would bias facility-level comparisons towards large urban hospitals.\nA further 54 rows (Uterine Surgery and Rib Resection only) have suppressed wait times although 5 or more cases were completed. The rule behind this is not documented; these rows are left as missing.\nA zero is a real value: 0 completed cases (15,771 rows) means no surgeries that quarter, and a median wait of 0 weeks means half of the patients had surgery within the same week as booking.\n\n\nCleaning in SQL Server\nThe raw file was loaded as text into a staging table, then validated and converted:\n\n\nShow code\n-- Validation: values that are neither numbers nor '&lt;5' (result: 0 for all four columns)\nSELECT COUNT(*) AS n_dirty\nFROM raw_wait_times\nWHERE (COMPLETED &lt;&gt; '&lt;5' OR COMPLETED IS NULL)\n  AND TRY_CAST(COMPLETED AS INT) IS NULL;\n\n-- Clean table: numeric types plus suppression flags\nSELECT\n    FISCAL_YEAR AS fiscal_year, QUARTER AS quarter,\n    HEALTH_AUTHORITY AS health_authority, HOSPITAL_NAME AS hospital,\n    PROCEDURE_GROUP AS procedure_group,\n    TRY_CAST(WAITING   AS INT)              AS waiting,\n    TRY_CAST(COMPLETED AS INT)              AS completed,\n    TRY_CAST(PERCENTILE_COMP_50TH AS FLOAT) AS p50_weeks,\n    TRY_CAST(PERCENTILE_COMP_90TH AS FLOAT) AS p90_weeks,\n    CASE WHEN WAITING   = '&lt;5' THEN 1 ELSE 0 END AS waiting_suppressed,\n    CASE WHEN COMPLETED = '&lt;5' THEN 1 ELSE 0 END AS completed_suppressed\nINTO wait_times_clean\nFROM raw_wait_times;"
   },
   {
-    "objectID": "cv.html#publications-talks",
-    "href": "cv.html#publications-talks",
-    "title": "Curriculum Vitae",
-    "section": "Publications & talks",
-    "text": "Publications & talks\nSee Publications and Talks."
+    "objectID": "portfolio/bc_surgical_wait_times.html#province-wide-trend",
+    "href": "portfolio/bc_surgical_wait_times.html#province-wide-trend",
+    "title": "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs",
+    "section": "1. Province-wide trend",
+    "text": "1. Province-wide trend\n\n\nShow code\nSELECT fiscal_year, quarter, completed, waiting, p50_weeks, p90_weeks\nFROM wait_times_clean\nWHERE health_authority = 'All Health Authorities'\n  AND hospital         = 'All Facilities'\n  AND procedure_group  = 'All Procedures'\nORDER BY fiscal_year, quarter;\n\n\n\n\nShow code\nprov &lt;- prov |&gt;\n  mutate(period = factor(paste(fiscal_year, quarter),\n                         levels = paste(fiscal_year, quarter)))\n\nprov_long &lt;- bind_rows(\n  transmute(prov, period, measure = \"Completed in quarter\", value = completed),\n  transmute(prov, period, measure = \"Waiting at quarter end\", value = waiting)\n)\n\ncovid &lt;- which(prov$fiscal_year == \"2020/21\" & prov$quarter == \"Q1\")\nbrk   &lt;- levels(prov$period)[grepl(\"Q1$\", levels(prov$period))]\n\nggplot(prov_long, aes(period, value, colour = measure, group = measure)) +\n  annotate(\"rect\", xmin = covid - 0.5, xmax = covid + 0.5,\n           ymin = -Inf, ymax = Inf, alpha = 0.15) +\n  geom_line(linewidth = 0.9) +\n  scale_x_discrete(breaks = brk, labels = sub(\" Q1\", \"\", brk)) +\n  scale_y_continuous(labels = scales::comma) +\n  labs(x = \"Fiscal year\", y = \"Cases\", colour = NULL) +\n  theme_minimal(base_size = 12) +\n  theme(legend.position = \"top\",\n        axis.text.x = element_text(angle = 45, hjust = 1))\n\n\n\n\n\n\n\n\nFigure 1: Completed surgeries per quarter and cases waiting at quarter end, British Columbia.\n\n\n\n\n\n\n\nShow code\nprov_wait &lt;- bind_rows(\n  transmute(prov, period, measure = \"Median (50th percentile)\", weeks = p50_weeks),\n  transmute(prov, period, measure = \"90th percentile\", weeks = p90_weeks)\n)\n\nggplot(prov_wait, aes(period, weeks, colour = measure, group = measure)) +\n  annotate(\"rect\", xmin = covid - 0.5, xmax = covid + 0.5,\n           ymin = -Inf, ymax = Inf, alpha = 0.15) +\n  geom_line(linewidth = 0.9) +\n  scale_x_discrete(breaks = brk, labels = sub(\" Q1\", \"\", brk)) +\n  labs(x = \"Fiscal year\", y = \"Weeks\", colour = NULL) +\n  theme_minimal(base_size = 12) +\n  theme(legend.position = \"top\",\n        axis.text.x = element_text(angle = 45, hjust = 1))\n\n\n\n\n\n\n\n\nFigure 2: Median and 90th-percentile wait for completed surgeries, British Columbia.\n\n\n\n\n\nThe shaded quarter is Q1 2020/21, when elective surgeries were postponed."
   },
   {
-    "objectID": "cv.html#service",
-    "href": "cv.html#service",
-    "title": "Curriculum Vitae",
-    "section": "Service",
-    "text": "Service\n\nPeer reviewer, Communications in Statistics: Simulation and Computation (2025)"
+    "objectID": "portfolio/bc_surgical_wait_times.html#year-over-year-change-window-function-lag",
+    "href": "portfolio/bc_surgical_wait_times.html#year-over-year-change-window-function-lag",
+    "title": "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs",
+    "section": "2. Year-over-year change (window function LAG)",
+    "text": "2. Year-over-year change (window function LAG)\nComparing each quarter with the same quarter of the previous year removes seasonal differences between quarters.\n\n\nShow code\nWITH prov AS (\n    SELECT fiscal_year, quarter, completed\n    FROM wait_times_clean\n    WHERE health_authority = 'All Health Authorities'\n      AND hospital         = 'All Facilities'\n      AND procedure_group  = 'All Procedures'\n)\nSELECT\n    fiscal_year,\n    quarter,\n    completed,\n    LAG(completed) OVER (PARTITION BY quarter ORDER BY fiscal_year) AS completed_last_year,\n    completed - LAG(completed) OVER (PARTITION BY quarter ORDER BY fiscal_year) AS yoy_change\nFROM prov\nWHERE fiscal_year &gt;= '2018/19'\nORDER BY fiscal_year, quarter;\n\n\n\n\nShow code\nyoy |&gt;\n  filter(fiscal_year &gt;= \"2019/20\") |&gt;\n  mutate(pct_change = round(100 * yoy_change / completed_last_year, 1)) |&gt;\n  knitr::kable(format.args = list(big.mark = \",\"),\n               col.names = c(\"Fiscal year\", \"Quarter\", \"Completed\",\n                             \"Same quarter last year\", \"Change\", \"Change (%)\"))\n\n\n\n\nTable 1: Completed surgeries compared with the same quarter one year earlier, 2019/20 onwards.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFiscal year\nQuarter\nCompleted\nSame quarter last year\nChange\nChange (%)\n\n\n\n\n2019/20\nQ1\n66,329\n65,553\n776\n1.2\n\n\n2019/20\nQ2\n59,547\n56,381\n3,166\n5.6\n\n\n2019/20\nQ3\n63,879\n63,132\n747\n1.2\n\n\n2019/20\nQ4\n58,448\n63,718\n-5,270\n-8.3\n\n\n2020/21\nQ1\n36,642\n66,329\n-29,687\n-44.8\n\n\n2020/21\nQ2\n62,687\n59,547\n3,140\n5.3\n\n\n2020/21\nQ3\n65,613\n63,879\n1,734\n2.7\n\n\n2020/21\nQ4\n70,667\n58,448\n12,219\n20.9\n\n\n2021/22\nQ1\n69,190\n36,642\n32,548\n88.8\n\n\n2021/22\nQ2\n61,914\n62,687\n-773\n-1.2\n\n\n2021/22\nQ3\n62,093\n65,613\n-3,520\n-5.4\n\n\n2021/22\nQ4\n61,520\n70,667\n-9,147\n-12.9\n\n\n2022/23\nQ1\n70,391\n69,190\n1,201\n1.7\n\n\n2022/23\nQ2\n61,642\n61,914\n-272\n-0.4\n\n\n2022/23\nQ3\n64,911\n62,093\n2,818\n4.5\n\n\n2022/23\nQ4\n70,588\n61,520\n9,068\n14.7\n\n\n2023/24\nQ1\n71,614\n70,391\n1,223\n1.7\n\n\n2023/24\nQ2\n64,805\n61,642\n3,163\n5.1\n\n\n2023/24\nQ3\n67,765\n64,911\n2,854\n4.4\n\n\n2023/24\nQ4\n73,593\n70,588\n3,005\n4.3\n\n\n2024/25\nQ1\n77,056\n71,614\n5,442\n7.6\n\n\n2024/25\nQ2\n67,127\n64,805\n2,322\n3.6\n\n\n2024/25\nQ3\n71,928\n67,765\n4,163\n6.1\n\n\n2024/25\nQ4\n73,117\n73,593\n-476\n-0.6"
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "Many processes follow a known kind of dynamic, such as exponential growth, a burning rate or the course of an epidemic, but real data about them are often sparse, irregular or clustered. Standard curve-fitting methods lose accuracy exactly where the data are thinnest, while fully parametric differential-equation models break down when the assumed equation is only approximately right."
+    "objectID": "portfolio/bc_surgical_wait_times.html#interior-health-longest-waits-by-procedure-window-function-rank",
+    "href": "portfolio/bc_surgical_wait_times.html#interior-health-longest-waits-by-procedure-window-function-rank",
+    "title": "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs",
+    "section": "3. Interior Health: longest waits by procedure (window function RANK)",
+    "text": "3. Interior Health: longest waits by procedure (window function RANK)\n\n\nShow code\nSELECT TOP 10\n    procedure_group,\n    waiting,\n    p90_weeks,\n    RANK() OVER (ORDER BY p90_weeks DESC) AS rank_p90\nFROM wait_times_clean\nWHERE health_authority = 'Interior'\n  AND hospital         = 'All Facilities'\n  AND procedure_group &lt;&gt; 'All Procedures'\n  AND fiscal_year      = '2024/25'\n  AND quarter          = 'Q4'\n  AND p90_weeks IS NOT NULL\nORDER BY rank_p90;\n\n\n\n\nShow code\nggplot(ih, aes(p90_weeks, reorder(procedure_group, p90_weeks))) +\n  geom_col(fill = \"#3b6ea8\") +\n  geom_text(aes(label = paste0(scales::comma(waiting), \" waiting\")),\n            hjust = -0.1, size = 3.5) +\n  scale_x_continuous(expand = expansion(mult = c(0, 0.3))) +\n  labs(x = \"90th-percentile wait (weeks)\", y = NULL) +\n  theme_minimal(base_size = 12)\n\n\n\n\n\n\n\n\nFigure 3: Interior Health, Q4 2024/25: procedures with the longest 90th-percentile wait. Labels show cases waiting at quarter end.\n\n\n\n\n\nLong waits and long waitlists point to different priorities. Tympanoplasty has the longest 90th-percentile wait but a small waitlist; hip and knee replacements have slightly shorter waits but far more patients waiting, so they carry the largest total backlog."
   },
   {
-    "objectID": "research.html#the-problem",
-    "href": "research.html#the-problem",
-    "title": "Research",
-    "section": "",
-    "text": "Many processes follow a known kind of dynamic, such as exponential growth, a burning rate or the course of an epidemic, but real data about them are often sparse, irregular or clustered. Standard curve-fitting methods lose accuracy exactly where the data are thinnest, while fully parametric differential-equation models break down when the assumed equation is only approximately right."
-  },
-  {
-    "objectID": "research.html#my-approach",
-    "href": "research.html#my-approach",
-    "title": "Research",
-    "section": "My approach",
-    "text": "My approach\nMy PhD thesis, Differential Equation-Constrained Local Polynomial Regression Models (UBC Okanagan, 2026; supervisor Dr. W. John Braun), develops a unified framework, DE-LPR, that builds differential-equation information directly into local polynomial regression. The estimator borrows structure from the equation where data are scarce and stays flexible where they are plentiful.\nThe framework covers five model classes:\n\nExponential growth: first-order ODE constraints, with theory for bias, variance and bandwidth selection\nQuasi-exponential growth: growth rates that drift over time\nGeneral linear ODEs\nGeneral nonlinear ODEs, benchmarked against parameter-cascade (PCODE) methods\nSecond- and higher-order ODEs\n\nAcross these, the DE-constrained estimators achieve lower asymptotic bias than conventional local polynomial estimators of the same degree while keeping comparable variance, and they perform markedly better under sparse designs."
-  },
-  {
-    "objectID": "research.html#applications",
-    "href": "research.html#applications",
-    "title": "Research",
-    "section": "Applications",
-    "text": "Applications\n\n\n🔥 Fire science\nEstimating burning-rate curves from firebrand data (Albini, 1979).\n\n\n🦠 Epidemiology\nSIR-based epidemic detection and reproduction-number estimation using Korean influenza-like-illness surveillance data.\n\n\n🧬 Oncology\nTumour-growth curves from sparse longitudinal measurements."
-  },
-  {
-    "objectID": "research.html#outputs",
-    "href": "research.html#outputs",
-    "title": "Research",
-    "section": "Outputs",
-    "text": "Outputs\nThe work has produced a journal article, several preprints and a workshop paper. See Publications for the full list."
-  },
-  {
-    "objectID": "talks.html",
-    "href": "talks.html",
-    "title": "Talks",
-    "section": "",
-    "text": "Jul 2026PhD thesis defence, University of British Columbia (Okanagan), Kelowna, BC\n\n\nJul 2025Maud Menten Institute HQP Summit, University of Alberta, Edmonton, AB\n\n\nJun 2025WNAR Annual Meeting (Western North American Region of the International Biometric Society), Whistler, BC\n\n\nMay 2025Statistical Society of Canada (SSC) Annual Meeting, University of Saskatchewan, Saskatoon, SK\n\n\nJun 2024Canadian Statistics Student Conference (CSSC), Memorial University, St. John’s, NL\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "portfolio.html",
-    "href": "portfolio.html",
-    "title": "Portfolio",
-    "section": "",
-    "text": "Wildfire Locations in British Columbia, 2024\n\n\n\nR\n\nsf\n\nggplot2\n\nggspatial\n\nGIS\n\nData visualization\n\n\n\nA map of every BC wildfire in 2024, with each fire sized and coloured by area burned.\n\n\n\n\n\n\n\n\n\n\n\n\nHIV Clinical Trial Survival Analysis (SAS)\n\n\n\nSAS\n\nSurvival Analysis\n\nPROC PHREG\n\nR\n\n\n\nTime-to-event analysis of the ACTG 175 HIV trial in SAS: Kaplan–Meier, Cox models, subgroup macros and RMST, cross-validated in R.\n\n\n\n\n\n\n\n\n\n\n\n\nCurve Estimation from Sparse Data\n\n\n\nR\n\nNonparametric regression\n\nODEs\n\nSimulation\n\n\n\nPhD research: differential equation-constrained regression applied to fire, epidemic and tumour-growth data.\n\n\n\n\n\n\n\n\n\n\n\n\nSales Dashboard\n\n\n\nR\n\nFlexdashboard\n\nPlotly\n\nggplot2\n\n\n\nAn interactive business dashboard with KPIs, revenue trends, regional sales and top products, built in R.\n\n\n\n\n\nNo matching items\n Back to top"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Chunlei Ge",
-    "section": "",
-    "text": "Statistician & Data Scientist · PhD in Statistics, UBC Okanagan · Kelowna, BC\nI am a statistician who builds models that stay reliable when data are messy, sparse or expensive to collect. I completed my PhD in Statistics at the University of British Columbia (Okanagan) in 2026, where my research combined differential equations with nonparametric regression to estimate growth and decay curves from limited data, with applications in fire science, epidemiology and oncology.\nAlongside research, I taught university mathematics for eight years in China and spent several years as a graduate teaching assistant at UBC Okanagan, so I am used to explaining technical results to people who aren’t statisticians. I also hold an MA in Statistics from York University.\nI currently work as a statistical consultant, and I’m open to roles in statistics, data science and analytics where careful modelling makes a real difference to decisions."
-  },
-  {
-    "objectID": "index.html#what-i-work-with",
-    "href": "index.html#what-i-work-with",
-    "title": "Chunlei Ge",
-    "section": "What I work with",
-    "text": "What I work with\n\nStatistical modelling Nonparametric regression Differential equations Simulation studies Epidemic modelling Data visualization Dashboards\n\n\nR Python SAS SQL Git LaTeX Quarto / R Markdown Shiny / Flexdashboard"
-  },
-  {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "Chunlei Ge",
-    "section": "News",
-    "text": "News\n\n\nSep 2026Started as a Statistical Consultant at Skytrac, Kelowna, BC.\n\n\nSep 2026PhD in Statistics conferred by the University of British Columbia.\n\n\nJul 2026Successfully defended my PhD thesis, Differential Equation-Constrained Local Polynomial Regression Models.\n\n\nJune 2026Paper with W. John Braun published in Communications in Statistics: Simulation and Computation.\n\n\nOct 2025Reviewed a paper for Communications in Statistics: Simulation and Computation.\n\n\nJul 2025Presented at the Maud Menten Institute HQP Summit, University of Alberta, Edmonton.\n\n\nJun 2025Presented at the WNAR Annual Meeting, Whistler, BC.\n\n\nMay 2025Presented at the SSC Annual Meeting, University of Saskatchewan, Saskatoon.\n\n\nJun 2024Presented at the CSSC, Memorial University, St. John’s, NL."
-  },
-  {
-    "objectID": "index.html#outside-work",
-    "href": "index.html#outside-work",
-    "title": "Chunlei Ge",
-    "section": "Outside work",
-    "text": "Outside work\nI love exploring nature and connecting with plants, and when inspiration strikes I paint watercolours of landscapes and flowers. Feel free to reach out about statistics, data, technology or camping.\n\n\n\nBow Lake, Banff National Park, August 2025"
+    "objectID": "portfolio/bc_surgical_wait_times.html#limitations",
+    "href": "portfolio/bc_surgical_wait_times.html#limitations",
+    "title": "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs",
+    "section": "Limitations",
+    "text": "Limitations\n\nWait times describe patients whose surgery was completed in the quarter; patients still waiting are not reflected in the percentiles.\nSuppressed small counts mean facility-level totals do not add up to the summary rows, and small hospitals are under-represented at the facility level.\nThe data measure “Wait Two” only (from the health authority’s receipt of the booking form to surgery), not the wait to see a specialist.\nResults may change when the Ministry restates historical data."
   },
   {
     "objectID": "portfolio/actg175-survival.html",
@@ -224,10 +154,129 @@
     "text": "Limitations and next steps\nACTG 175 is a randomized controlled trial, not observational registry data, so the estimated treatment effects are not affected by confounding by indication. Subgroup analyses are exploratory and were not powered for subgroup-specific conclusions. A natural next step is to simulate an observational cohort from these data and apply propensity score methods, the setting typical of HIV registry research.\nData: Hammer SM et al. (1996). A trial comparing nucleoside monotherapy with combination therapy in HIV-infected adults with CD4 cell counts from 200 to 500 per cubic millimeter. New England Journal of Medicine, 335(15), 1081–1090. Dataset accessed via the UCI Machine Learning Repository (ID 890)."
   },
   {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "PhD in Mathematics (Statistics), University of British Columbia (Okanagan), Kelowna, BC Sep 2020 – Sep 2026\n\nThesis: Differential Equation-Constrained Local Polynomial Regression Models. Supervisor: Dr. W. John Braun.\n\nMA in Statistics, York University, Toronto, ON 2015"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "PhD in Mathematics (Statistics), University of British Columbia (Okanagan), Kelowna, BC Sep 2020 – Sep 2026\n\nThesis: Differential Equation-Constrained Local Polynomial Regression Models. Supervisor: Dr. W. John Braun.\n\nMA in Statistics, York University, Toronto, ON 2015"
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "Curriculum Vitae",
+    "section": "Experience",
+    "text": "Experience\n\nStatistical Consultant, Skytrac, Kelowna, BC Sep 2026 – present\n\n\nLead the statistical design and analysis for design-of-experiments investigations of an aerospace communications product, working with engineering and management teams\nDesigned a split-plot screening experiment and wrote the design document, which serves as a statistical analysis plan: pre-specified analysis model and reference levels, randomization scheme and balance checks, and explicit assumptions and limitations\n\n\nGraduate Research Assistant, University of British Columbia (Okanagan) 2020 – 2026\n\n\nDeveloped differential equation-constrained nonparametric regression methods for sparse data, with theory, simulation studies and software in R\nApplied the methods to fire-science, epidemic surveillance and tumour-growth data\nWrote one journal article, one conference paper and four preprints, and presented at four national and regional conferences\n\n\nGraduate Teaching Assistant, University of British Columbia (Okanagan) 2020 – 2026\n\n\nTaught and supported undergraduate courses in mathematics, statistics and data science"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "Curriculum Vitae",
+    "section": "Skills",
+    "text": "Skills\nStatistics: statistical modelling, nonparametric and local polynomial regression, differential-equation models, simulation studies, epidemic (SIR) modelling, bandwidth selection\nProgramming: R, Python, SAS, SQL, Git\nCommunication & tools: LaTeX, Quarto / R Markdown, Shiny / Flexdashboard, data visualization"
+  },
+  {
+    "objectID": "cv.html#publications-talks",
+    "href": "cv.html#publications-talks",
+    "title": "Curriculum Vitae",
+    "section": "Publications & talks",
+    "text": "Publications & talks\nSee Publications and Talks."
+  },
+  {
+    "objectID": "cv.html#service",
+    "href": "cv.html#service",
+    "title": "Curriculum Vitae",
+    "section": "Service",
+    "text": "Service\n\nPeer reviewer, Communications in Statistics: Simulation and Computation (2025)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Chunlei Ge",
+    "section": "",
+    "text": "Statistician & Data Scientist · PhD in Statistics, UBC Okanagan · Kelowna, BC\nI am a statistician who builds models that stay reliable when data are messy, sparse or expensive to collect. I completed my PhD in Statistics at the University of British Columbia (Okanagan) in 2026, where my research combined differential equations with nonparametric regression to estimate growth and decay curves from limited data, with applications in fire science, epidemiology and oncology.\nAlongside research, I taught university mathematics for eight years in China and spent several years as a graduate teaching assistant at UBC Okanagan, so I am used to explaining technical results to people who aren’t statisticians. I also hold an MA in Statistics from York University.\nI currently work as a statistical consultant, and I’m open to roles in statistics, data science and analytics where careful modelling makes a real difference to decisions."
+  },
+  {
+    "objectID": "index.html#what-i-work-with",
+    "href": "index.html#what-i-work-with",
+    "title": "Chunlei Ge",
+    "section": "What I work with",
+    "text": "What I work with\n\nStatistical modelling Nonparametric regression Differential equations Simulation studies Epidemic modelling Data visualization Dashboards\n\n\nR Python SAS SQL Git LaTeX Quarto / R Markdown Shiny / Flexdashboard"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Chunlei Ge",
+    "section": "News",
+    "text": "News\n\n\nSep 2026Started as a Statistical Consultant at Skytrac, Kelowna, BC.\n\n\nSep 2026PhD in Statistics conferred by the University of British Columbia.\n\n\nJul 2026Successfully defended my PhD thesis, Differential Equation-Constrained Local Polynomial Regression Models.\n\n\nJune 2026Paper with W. John Braun published in Communications in Statistics: Simulation and Computation.\n\n\nOct 2025Reviewed a paper for Communications in Statistics: Simulation and Computation.\n\n\nJul 2025Presented at the Maud Menten Institute HQP Summit, University of Alberta, Edmonton.\n\n\nJun 2025Presented at the WNAR Annual Meeting, Whistler, BC.\n\n\nMay 2025Presented at the SSC Annual Meeting, University of Saskatchewan, Saskatoon.\n\n\nJun 2024Presented at the CSSC, Memorial University, St. John’s, NL."
+  },
+  {
+    "objectID": "index.html#outside-work",
+    "href": "index.html#outside-work",
+    "title": "Chunlei Ge",
+    "section": "Outside work",
+    "text": "Outside work\nI love exploring nature and connecting with plants, and when inspiration strikes I paint watercolours of landscapes and flowers. Feel free to reach out about statistics, data, technology or camping.\n\n\n\nBow Lake, Banff National Park, August 2025"
+  },
+  {
     "objectID": "portfolio/bc-wildfire-2024.html",
     "href": "portfolio/bc-wildfire-2024.html",
     "title": "Wildfire Locations in British Columbia, 2024",
     "section": "",
     "text": "Wildfire locations in British Columbia, 2024. Point size and colour show fire size in hectares.\n\n\nThis map shows the location and size of every wildfire recorded in British Columbia in 2024, using data from the BC Wildfire Service.\nWhat it shows\n\nFires were most numerous in the southern interior, but most of them were small.\nThe area burned was dominated by a handful of very large fires in the northeast, including the Nogah Creek fire.\n\nHow it was made\n\nBuilt in R with sf for the spatial data, ggplot2 for the map, and ggspatial for the basemap.\nFire size is mapped to both point size and colour, so the largest fires stand out against the many small ones.\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "portfolio/phd-research.html",
+    "href": "portfolio/phd-research.html",
+    "title": "Curve Estimation from Sparse Data",
+    "section": "",
+    "text": "My PhD work developed statistical methods that combine differential equations with local polynomial regression, so that curves can be estimated accurately even where data are sparse.\nHighlights\n\nBuilt a unified estimation framework covering exponential, quasi-exponential, linear, nonlinear and higher-order ODE models\nProved lower asymptotic bias than standard local polynomial estimators at comparable variance\nRan extensive simulation studies under uniform and sparse designs\nApplied the methods to firebrand burning-rate data, Korean influenza surveillance data and tumour growth\n\nRead more on the Research page →\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "Portfolio",
+    "section": "",
+    "text": "BC Surgical Wait Times: Post-Pandemic Recovery and Interior Health Backlogs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWildfire Locations in British Columbia, 2024\n\n\n\nR\n\nsf\n\nggplot2\n\nggspatial\n\nGIS\n\nData visualization\n\n\n\nA map of every BC wildfire in 2024, with each fire sized and coloured by area burned.\n\n\n\n\n\n\n\n\n\n\n\n\nHIV Clinical Trial Survival Analysis (SAS)\n\n\n\nSAS\n\nSurvival Analysis\n\nPROC PHREG\n\nR\n\n\n\nTime-to-event analysis of the ACTG 175 HIV trial in SAS: Kaplan–Meier, Cox models, subgroup macros and RMST, cross-validated in R.\n\n\n\n\n\n\n\n\n\n\n\n\nCurve Estimation from Sparse Data\n\n\n\nR\n\nNonparametric regression\n\nODEs\n\nSimulation\n\n\n\nPhD research: differential equation-constrained regression applied to fire, epidemic and tumour-growth data.\n\n\n\n\n\n\n\n\n\n\n\n\nSales Dashboard\n\n\n\nR\n\nFlexdashboard\n\nPlotly\n\nggplot2\n\n\n\nAn interactive business dashboard with KPIs, revenue trends, regional sales and top products, built in R.\n\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Many processes follow a known kind of dynamic, such as exponential growth, a burning rate or the course of an epidemic, but real data about them are often sparse, irregular or clustered. Standard curve-fitting methods lose accuracy exactly where the data are thinnest, while fully parametric differential-equation models break down when the assumed equation is only approximately right."
+  },
+  {
+    "objectID": "research.html#the-problem",
+    "href": "research.html#the-problem",
+    "title": "Research",
+    "section": "",
+    "text": "Many processes follow a known kind of dynamic, such as exponential growth, a burning rate or the course of an epidemic, but real data about them are often sparse, irregular or clustered. Standard curve-fitting methods lose accuracy exactly where the data are thinnest, while fully parametric differential-equation models break down when the assumed equation is only approximately right."
+  },
+  {
+    "objectID": "research.html#my-approach",
+    "href": "research.html#my-approach",
+    "title": "Research",
+    "section": "My approach",
+    "text": "My approach\nMy PhD thesis, Differential Equation-Constrained Local Polynomial Regression Models (UBC Okanagan, 2026; supervisor Dr. W. John Braun), develops a unified framework, DE-LPR, that builds differential-equation information directly into local polynomial regression. The estimator borrows structure from the equation where data are scarce and stays flexible where they are plentiful.\nThe framework covers five model classes:\n\nExponential growth: first-order ODE constraints, with theory for bias, variance and bandwidth selection\nQuasi-exponential growth: growth rates that drift over time\nGeneral linear ODEs\nGeneral nonlinear ODEs, benchmarked against parameter-cascade (PCODE) methods\nSecond- and higher-order ODEs\n\nAcross these, the DE-constrained estimators achieve lower asymptotic bias than conventional local polynomial estimators of the same degree while keeping comparable variance, and they perform markedly better under sparse designs."
+  },
+  {
+    "objectID": "research.html#applications",
+    "href": "research.html#applications",
+    "title": "Research",
+    "section": "Applications",
+    "text": "Applications\n\n\n🔥 Fire science\nEstimating burning-rate curves from firebrand data (Albini, 1979).\n\n\n🦠 Epidemiology\nSIR-based epidemic detection and reproduction-number estimation using Korean influenza-like-illness surveillance data.\n\n\n🧬 Oncology\nTumour-growth curves from sparse longitudinal measurements."
+  },
+  {
+    "objectID": "research.html#outputs",
+    "href": "research.html#outputs",
+    "title": "Research",
+    "section": "Outputs",
+    "text": "Outputs\nThe work has produced a journal article, several preprints and a workshop paper. See Publications for the full list."
   }
 ]
