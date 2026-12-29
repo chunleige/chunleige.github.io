@@ -1,7 +1,7 @@
 ---
 title: "Chunlei Ge"
 pagetitle: "Chunlei Ge | Statistician & Data Scientist"
-image: images/Chunlei_Ge.jpg
+image: images/Chunlei_2026.jpg
 about:
   template: trestles
   image-shape: round
