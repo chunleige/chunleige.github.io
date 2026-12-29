@@ -2,6 +2,7 @@
   {
     "listing": "/portfolio.html",
     "items": [
+      "/portfolio/epidemic-sir.html",
       "/portfolio/bc_surgical_wait_times.html",
       "/portfolio/bc-wildfire-2024.html",
       "/portfolio/actg175-survival.html",
